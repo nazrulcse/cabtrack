@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CabTrack</string>
+    <string name="title_activity_main">CabTrack</string>
+    <string name="package_name">com.cabtrack.app</string>
+    <string name="custom_url_scheme">com.cabtrack.app</string>
+</resources>
